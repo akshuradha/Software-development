@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartTraffic AI | Simulation Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>Traffic Simulation Engine</h1>
+            <div class="controls">
+                <button id="startBtn" class="btn primary">Start Simulation</button>
+                <button id="pauseBtn" class="btn secondary">Pause</button>
+                <button id="resetBtn" class="btn danger">Reset</button>
+            </div>
+        </header>
+
+        <main>
+            <div class="canvas-container">
+                <canvas id="trafficCanvas"></canvas>
+            </div>
+
+            <aside class="dashboard">
+                <h2>Live Metrics</h2>
+                <div class="metric-card">
+                    <span class="label">Total Vehicles</span>
+                    <span id="totalVehicles" class="value">0</span>
+                </div>
+                <div class="metric-card">
+                    <span class="label">Congestion Level</span>
+                    <div class="progress-bar">
+                        <div id="congestionFill" class="fill"></div>
+                    </div>
+                    <span id="congestionValue" class="value">0%</span>
+                </div>
+                <div class="metric-card">
+                    <span class="label">Avg Queue Length</span>
+                    <span id="queueLength" class="value">0</span>
+                </div>
+                <div class="legend">
+                    <div class="item"><span class="dot car"></span> Normal Vehicle</div>
+                    <div class="item"><span class="dot emergency"></span> Emergency Vehicle</div>
+                    <div class="item"><span class="dot signal"></span> Traffic Signal</div>
+                </div>
+            </aside>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
